@@ -98,6 +98,8 @@ TVOC 与 CH₂O 的原始值乘以 `0.001`，由千分之一 mg/m³ 转换为 mg
 | `ch2o_mg_m3()`                                  | 读取甲醛（CH₂O）浓度，单位 mg/m³         |
 | `co2_ppm()`                                     | 读取 CO₂ 浓度，单位 ppm                  |
 
+**实现细节说明：** 实现细节与完整 API 注释以头文件为准，详见 [src/nulllab_aq01.h](src/nulllab_aq01.h)。
+
 ## 常见问题
 
 **Q：刚上电时读数漂移、不准确？**
@@ -119,18 +121,6 @@ AQ01 传感器需要预热。首次上电后请等待 **至少 5~10 分钟**，�
 **Q：串口看不到任何输出？**
 
 示例使用 115200 bps 波特率，请确认串口监视器波特率一致。
-
-## 项目结构
-
-```text
-nulllab_aq01/
-├── src/nulllab_aq01.h      # 库源码（纯头文件）
-├── examples/aq01/aq01.ino  # 基础读数示例
-├── library.properties      # Arduino 库描述文件
-├── LICENSE                 # 许可证
-├── README.md               # 英文文档
-└── README.zh-CN.md         # 中文文档
-```
 
 ## 许可证
 

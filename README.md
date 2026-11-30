@@ -98,6 +98,8 @@ TVOC and CH₂O raw values are multiplied by `0.001` to convert from milli-mg/m�
 | `ch2o_mg_m3()`                                  | Read the formaldehyde (CH₂O) concentration in mg/m³        |
 | `co2_ppm()`                                     | Read the CO₂ concentration in ppm                          |
 
+**Implementation details:** For implementation details and the complete API reference, see the header file: [src/nulllab_aq01.h](src/nulllab_aq01.h).
+
 ## Troubleshooting
 
 **Q: Readings drift or look wrong right after power-on?**
@@ -119,18 +121,6 @@ The underlying cyf I2C helper treats a failed transmission or a short read as fa
 **Q: Nothing at all on the serial monitor?**
 
 The example uses a 115200 bps baud rate — make sure the serial monitor matches.
-
-## Project Layout
-
-```text
-nulllab_aq01/
-├── src/nulllab_aq01.h      # Library source (header-only)
-├── examples/aq01/aq01.ino  # Basic measurement example
-├── library.properties      # Arduino library metadata
-├── LICENSE                 # License
-├── README.md               # English documentation
-└── README.zh-CN.md         # Chinese documentation
-```
 
 ## License
 
