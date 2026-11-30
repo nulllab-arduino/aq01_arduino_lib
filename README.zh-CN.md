@@ -60,11 +60,11 @@ AQ01 模块通过 I2C 与主机连接，典型接法如下（以 UNO 为例）�
 ```text
 00.00.00.000 I aq01.ino:20 setup] AQ01 demo
 00.00.00.001 I aq01.ino:21 setup] start measuring...
-00.00.00.004 I aq01.ino:23 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
-00.00.01.011 I aq01.ino:23 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
+00.00.00.004 I aq01.ino:29 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
+00.00.01.011 I aq01.ino:29 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
 ...
-00.09.43.470 I aq01.ino:23 loop] TVOC: 0.037 mg/m3, CH2O: 0.011 mg/m3, CO2: 390 ppm
-00.09.44.474 I aq01.ino:23 loop] TVOC: 0.032 mg/m3, CH2O: 0.009 mg/m3, CO2: 386 ppm
+00.09.43.470 I aq01.ino:29 loop] TVOC: 0.037 mg/m3, CH2O: 0.011 mg/m3, CO2: 390 ppm
+00.09.44.474 I aq01.ino:29 loop] TVOC: 0.032 mg/m3, CH2O: 0.009 mg/m3, CO2: 386 ppm
 ```
 
 > 上述数值仅为示例，实际读数取决于传感器与环境。日志格式（时间戳、级别、源码行号）来自 cyf 的日志模块。
