@@ -13,7 +13,7 @@ Key features:
 - Configurable I2C address;
 - Header-only C++ implementation with no dynamic memory allocation, built on cyf (cyfney-cpp).
 
-> **Warm-up required:** After the first power-up, let the sensor warm up for **at least 5–10 minutes**. Values may drift or remain unchanged during this period; collect readings only once they have stabilized. The same warm-up applies after a power-off and power-on cycle.
+**Warm-up required:** After the first power-up, let the sensor warm up for **at least 5–10 minutes**. Values may drift or remain unchanged during this period; collect readings only once they have stabilized. The same warm-up applies after a power-off and power-on cycle.
 
 ## Hardware Requirements
 
