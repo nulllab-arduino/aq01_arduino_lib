@@ -60,8 +60,11 @@ The bundled example `examples/aq01/aq01.ino` reads and prints all three measurem
 ```text
 00.00.00.000 I aq01.ino:20 setup] AQ01 demo
 00.00.00.001 I aq01.ino:21 setup] start measuring...
-00.00.01.002 I aq01.ino:29 loop] TVOC: 0.125 mg/m3, CH2O: 0.012 mg/m3, CO2: 612 ppm
-00.00.02.003 I aq01.ino:29 loop] TVOC: 0.124 mg/m3, CH2O: 0.012 mg/m3, CO2: 615 ppm
+00.00.00.004 I aq01.ino:23 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
+00.00.01.011 I aq01.ino:23 loop] TVOC: 0.005 mg/m3, CH2O: 0.001 mg/m3, CO2: 364 ppm
+...
+00.09.43.470 I aq01.ino:23 loop] TVOC: 0.037 mg/m3, CH2O: 0.011 mg/m3, CO2: 390 ppm
+00.09.44.474 I aq01.ino:23 loop] TVOC: 0.032 mg/m3, CH2O: 0.009 mg/m3, CO2: 386 ppm
 ```
 
 > The numbers above are illustrative only; actual readings depend on the sensor and the environment. The log format (timestamp, level, source line) comes from cyf's logging module.
