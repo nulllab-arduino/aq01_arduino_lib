@@ -22,12 +22,14 @@ void setup() {
 }
 
 void loop() {
+  const float tvoc_mg_m3 = g_aq01.tvoc_mg_m3();
+  const float ch2o_mg_m3 = g_aq01.ch2o_mg_m3();
+  const uint16_t co2_ppm = g_aq01.co2_ppm();
+
   // Use String(..., 3).c_str() instead of "%f" so the output also works on
   // AVR cores, whose printf(family) does not format floating-point values.
-  const String tvoc = String(g_aq01.tvoc_mg_m3(), 3);
-  const String ch2o = String(g_aq01.ch2o_mg_m3(), 3);
-  CLOGI("TVOC: %s mg/m3, CH2O: %s mg/m3, CO2: %u ppm", tvoc.c_str(), ch2o.c_str(),
-        static_cast<unsigned>(g_aq01.co2_ppm()));
+  CLOGI("TVOC: %s mg/m3, CH2O: %s mg/m3, CO2: %u ppm", String(tvoc_mg_m3, 3).c_str(), String(ch2o_mg_m3, 3).c_str(),
+        static_cast<unsigned>(co2_ppm));
 
   delay(1000);
 }
