@@ -79,24 +79,14 @@ The default address is `0x42`. If the module's address was changed, pass it to t
 nulllab::Aq01 aq01(Wire, 0x43);  // custom I2C address
 ```
 
-### Measurements and registers
-
-| Measurement | Register | Raw type / unit      | Returned value        |
-| ----------- | -------- | -------------------- | --------------------- |
-| TVOC        | `0x10`   | `uint16_t`, 0.001 mg/m³ | `float`, mg/m³     |
-| CH₂O        | `0x12`   | `uint16_t`, 0.001 mg/m³ | `float`, mg/m³     |
-| CO₂         | `0x14`   | `uint16_t`, ppm      | `uint16_t`, ppm       |
-
-TVOC and CH₂O raw values are multiplied by `0.001` to convert from milli-mg/m³ to mg/m³. CO₂ is returned as-is.
-
 ### API
 
-| Method                                          | Description                                                |
-| ----------------------------------------------- | ---------------------------------------------------------- |
-| `Aq01(TwoWire& wire, uint8_t address = 0x42)`   | Constructor; takes the I2C instance and the device address |
-| `tvoc_mg_m3()`                                  | Read the TVOC concentration in mg/m³                       |
-| `ch2o_mg_m3()`                                  | Read the formaldehyde (CH₂O) concentration in mg/m³        |
-| `co2_ppm()`                                     | Read the CO₂ concentration in ppm                          |
+| Method                                        | Return type | Description                                                |
+| --------------------------------------------- | ----------- | ---------------------------------------------------------- |
+| `Aq01(TwoWire& wire, uint8_t address = 0x42)` | —           | Constructor; takes the I2C instance and the device address |
+| `tvoc_mg_m3()`                                | `float`     | Read the TVOC concentration in mg/m³                       |
+| `ch2o_mg_m3()`                                | `float`     | Read the formaldehyde (CH₂O) concentration in mg/m³        |
+| `co2_ppm()`                                   | `uint16_t`  | Read the CO₂ concentration in ppm                          |
 
 **Implementation details:** For implementation details and the complete API reference, see the header file: [src/nulllab_aq01.h](src/nulllab_aq01.h).
 
